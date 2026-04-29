@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Instituto Arvorecer</title>
+  <meta name="description" content="Entre em contato com o Instituto Arvorecer. Tire dúvidas, saiba mais sobre nossos programas ou agende uma visita.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div id="page-loader"><div class="loader-logo">Arvo<span>recer</span></div><div class="loader-line"><div class="loader-fill"></div></div></div>
+<div id="scroll-progress"></div>
+
+<header class="header" id="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Arvo<span class="gold">recer</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contato.html" class="active">Contato</a></li>
+      </ul>
+      <div class="portal-wrapper">
+        <button class="portal-btn"><i class="fas fa-lock"></i> Acessar Plataforma <i class="fas fa-chevron-down"></i></button>
+        <div class="portal-dropdown">
+          <div class="portal-dropdown-title">Selecione seu perfil</div>
+          <a href="#" class="portal-item"><div class="portal-item-icon"><i class="fas fa-user-graduate"></i></div><div class="portal-item-text"><strong>Acesso do Aluno</strong><span>Notas, materiais e frequência</span></div></a>
+          <a href="#" class="portal-item"><div class="portal-item-icon"><i class="fas fa-chalkboard-teacher"></i></div><div class="portal-item-text"><strong>Acesso do Professor</strong><span>Turmas, lançamentos e recursos</span></div></a>
+          <a href="#" class="portal-item"><div class="portal-item-icon"><i class="fas fa-users"></i></div><div class="portal-item-text"><strong>Acesso do Responsável</strong><span>Acompanhe o desenvolvimento</span></div></a>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <a href="index.html">Home</a><a href="sobre.html">Sobre</a><a href="cursos.html">Cursos</a><a href="blog.html">Blog</a><a href="contato.html">Contato</a>
+  <button class="portal-btn btn-lg"><i class="fas fa-lock"></i> Acessar Plataforma</button>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-blob page-hero-blob-1"></div>
+  <div class="page-hero-blob page-hero-blob-2"></div>
+  <div class="page-hero-content">
+    <span class="eyebrow">Contato</span>
+    <h1>Vamos <em>conversar?</em></h1>
+    <p>Tire suas dúvidas, saiba mais sobre nossos programas ou simplesmente nos diga olá. Estamos aqui para você.</p>
+  </div>
+</section>
+
+<!-- FORMULÁRIO + INFORMAÇÕES -->
+<section class="section section--branco">
+  <div class="container">
+    <div class="grid-2" style="gap:5rem;align-items:start;">
+
+      <!-- Formulário -->
+      <div class="reveal-left">
+        <span class="eyebrow">Envie uma mensagem</span>
+        <h2 style="margin-bottom:0.5rem;">Fale com a gente</h2>
+        <div class="divider divider-left" style="margin-bottom:2rem;"></div>
+        <form class="contato-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nome">Nome completo *</label>
+              <input type="text" id="nome" class="form-control" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" class="form-control" placeholder="(11) 9xxxx-xxxx">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" class="form-control" placeholder="seu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" class="form-control">
+              <option value="">Selecione um assunto</option>
+              <option>Informações sobre cursos</option>
+              <option>Processo seletivo</option>
+              <option>Parcerias institucionais</option>
+              <option>Programas in-company</option>
+              <option>Imprensa</option>
+              <option>Outros</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" class="form-control" placeholder="Escreva sua mensagem..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-azul btn-lg" style="width:100%;justify-content:center;">
+            <span class="btn-shimmer"></span>
+            <i class="fas fa-paper-plane"></i> Enviar mensagem
+          </button>
+          <p style="font-size:0.82rem;color:var(--texto-suave);text-align:center;margin-top:1rem;">
+            <i class="fas fa-clock"></i> Respondemos em até 24 horas úteis
+          </p>
+        </form>
+      </div>
+
+      <!-- Informações -->
+      <div class="reveal-right">
+        <span class="eyebrow">Informações</span>
+        <h2 style="margin-bottom:0.5rem;">Como nos encontrar</h2>
+        <div class="divider divider-left" style="margin-bottom:2rem;"></div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-location-dot"></i></div>
+          <div>
+            <strong>Endereço</strong>
+            <p>Av. das Palmeiras, 1.240 — Jardim Universitário<br>São Paulo – SP · CEP: 04.567-890</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <strong>Telefone</strong>
+            <p><a href="tel:+551134567890">(11) 3456-7890</a></p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <strong>WhatsApp</strong>
+            <p><a href="https://wa.me/5511987654321">(11) 98765-4321</a></p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>E-mail</strong>
+            <p><a href="mailto:contato@institutoarvorecer.com.br">contato@institutoarvorecer.com.br</a></p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <strong>Horário de atendimento</strong>
+            <p>Segunda a sexta: 8h às 19h<br>Sábados: 8h às 13h</p>
+          </div>
+        </div>
+
+        <div style="margin-top:0.5rem;">
+          <strong style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--azul-medio);display:block;margin-bottom:0.75rem;">Redes sociais</strong>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section class="section-sm section--cinza">
+  <div class="container">
+    <div class="map-placeholder reveal">
+      <i class="fas fa-map-location-dot"></i>
+      <p>Instituto Arvorecer — Av. das Palmeiras, 1.240</p>
+      <span>5 min a pé da Estação Pinheiros (Linha 4-Amarela)</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ CONTATO -->
+<section class="section section--branco">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Antes de escrever</span>
+      <h2>Talvez já tenhamos a resposta</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="accordion-item">
+        <button class="accordion-btn">Quando abrem novas turmas? <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></button>
+        <div class="accordion-content">Turmas novas a cada semestre — março e agosto. As inscrições abrem 2 meses antes do início. Fique de olho na nossa newsletter para não perder!</div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">Como funciona o processo seletivo? <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></button>
+        <div class="accordion-content">Formulário de inscrição online + entrevista por videochamada com nossa equipe pedagógica. O processo é acolhedor — queremos entender seu momento e seus objetivos, não apenas avaliar seu currículo.</div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">Vocês têm programas para empresas? <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></button>
+        <div class="accordion-content">Sim! Oferecemos programas in-company totalmente personalizados. Diagnóstico, desenho pedagógico, facilitação e acompanhamento de impacto — tudo sob medida para a sua organização.</div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-btn">Posso visitar o instituto antes de me inscrever? <div class="accordion-icon"><i class="fas fa-chevron-down"></i></div></button>
+        <div class="accordion-content">Claro! Oferecemos visitas guiadas às terças e quintas, das 10h às 17h. Agende pelo formulário acima ou pelo WhatsApp. Será um prazer recebê-lo.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="nav-logo">Arvo<span class="gold">recer</span></a><p>Educação que planta raízes e liberta asas.</p><div class="footer-social"><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></div></div>
+      <div class="footer-col"><h5>Navegação</h5><ul><li><a href="index.html">Home</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="cursos.html">Cursos</a></li><li><a href="blog.html">Blog</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+      <div class="footer-col"><h5>Programas</h5><ul><li><a href="cursos.html">Liderança Consciente</a></li><li><a href="cursos.html">Gestão Estratégica</a></li><li><a href="cursos.html">Educação Transformadora</a></li><li><a href="cursos.html">Comunicação de Impacto</a></li></ul></div>
+      <div class="footer-col"><h5>Contato</h5><ul><li><a href="mailto:contato@institutoarvorecer.com.br">contato@institutoarvorecer.com.br</a></li><li><a href="tel:+551134567890">(11) 3456-7890</a></li><li><a href="#">Av. das Palmeiras, 1.240 · SP</a></li></ul></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Instituto Arvorecer. Todos os direitos reservados.</p></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Arvorecer | Educação que Transforma</title>
+  <meta name="description" content="O Instituto Arvorecer forma pessoas inteiras — profissionalmente competentes, humanamente conscientes. Conheça nossos programas de educação transformadora.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <div class="loader-logo">Arvo<span>recer</span></div>
+  <div class="loader-line"><div class="loader-fill"></div></div>
+</div>
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-progress"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">Arvo<span class="gold">recer</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <div class="portal-wrapper">
+        <button class="portal-btn" aria-haspopup="true" aria-expanded="false">
+          <i class="fas fa-lock"></i> Acessar Plataforma <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="portal-dropdown" role="menu">
+          <div class="portal-dropdown-title">Selecione seu perfil</div>
+          <a href="#" class="portal-item" role="menuitem">
+            <div class="portal-item-icon"><i class="fas fa-user-graduate"></i></div>
+            <div class="portal-item-text">
+              <strong>Acesso do Aluno</strong>
+              <span>Notas, materiais e frequência</span>
+            </div>
+          </a>
+          <a href="#" class="portal-item" role="menuitem">
+            <div class="portal-item-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+            <div class="portal-item-text">
+              <strong>Acesso do Professor</strong>
+              <span>Turmas, lançamentos e recursos</span>
+            </div>
+          </a>
+          <a href="#" class="portal-item" role="menuitem">
+            <div class="portal-item-icon"><i class="fas fa-users"></i></div>
+            <div class="portal-item-text">
+              <strong>Acesso do Responsável</strong>
+              <span>Acompanhe o desenvolvimento</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" role="dialog" aria-label="Menu de navegação">
+  <a href="index.html">Home</a>
+  <a href="sobre.html">Sobre</a>
+  <a href="cursos.html">Cursos</a>
+  <a href="blog.html">Blog</a>
+  <a href="contato.html">Contato</a>
+  <button class="portal-btn btn-lg" onclick="window.location='#'">
+    <i class="fas fa-lock"></i> Acessar Plataforma
+  </button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+    <div class="hero-dots"></div>
+    <canvas id="heroCanvas"></canvas>
+    <!-- Árvore SVG animada -->
+    <svg class="hero-tree" viewBox="0 0 300 520" xmlns="http://www.w3.org/2000/svg">
+      <path class="branch-path" stroke-width="3" d="M150 520 L150 380"/>
+      <path class="branch-path" stroke-width="2.5" d="M150 440 L80 340 L50 280"/>
+      <path class="branch-path" stroke-width="2.5" d="M150 440 L220 340 L250 280"/>
+      <path class="branch-path" stroke-width="2" d="M150 390 L100 310 L75 260"/>
+      <path class="branch-path" stroke-width="2" d="M150 390 L200 310 L225 260"/>
+      <path class="branch-path" stroke-width="1.5" d="M150 380 L130 300 L110 240 L100 190"/>
+      <path class="branch-path" stroke-width="1.5" d="M150 380 L170 300 L190 240 L200 190"/>
+      <path class="branch-path" stroke-width="1" d="M100 190 L80 150 L65 110"/>
+      <path class="branch-path" stroke-width="1" d="M100 190 L115 145 L120 100"/>
+      <path class="branch-path" stroke-width="1" d="M200 190 L220 150 L235 110"/>
+      <path class="branch-path" stroke-width="1" d="M200 190 L185 145 L180 100"/>
+      <path class="branch-path" stroke-width="0.8" d="M50 280 L30 240 L20 200"/>
+      <path class="branch-path" stroke-width="0.8" d="M250 280 L270 240 L280 200"/>
+    </svg>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">Instituto Arvorecer</span>
+      <h1>Educação que planta raízes e <em>liberta asas</em></h1>
+      <p>Somos um instituto educacional que acredita no poder transformador do conhecimento. Cada pessoa que passa pelo Arvorecer sai com mais do que um diploma — sai transformada.</p>
+      <div class="hero-buttons">
+        <a href="cursos.html" class="btn btn-dourado btn-lg">
+          <span class="btn-shimmer"></span>
+          <i class="fas fa-arrow-right"></i> Conheça os cursos
+        </a>
+        <a href="sobre.html" class="btn btn-outline-branco btn-lg">Nossa história</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Role para descobrir</span>
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+  </div>
+</section>
+
+<!-- PORTAL DE ACESSO -->
+<section class="portal-section">
+  <div class="container">
+    <div class="portal-cards" data-stagger>
+      <div class="portal-card reveal d1">
+        <div class="portal-card-icon"><i class="fas fa-user-graduate"></i></div>
+        <h3>Área do Aluno</h3>
+        <p>Acesse suas notas, materiais de aula, frequência e comunicados em um só lugar.</p>
+        <a href="#" class="btn btn-outline-branco">
+          <span class="btn-shimmer"></span>
+          <i class="fas fa-sign-in-alt"></i> Entrar como Aluno
+        </a>
+      </div>
+      <div class="portal-card reveal d2">
+        <div class="portal-card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Área do Professor</h3>
+        <p>Gerencie turmas, lance notas, compartilhe recursos e acompanhe seus alunos.</p>
+        <a href="#" class="btn btn-outline-branco">
+          <span class="btn-shimmer"></span>
+          <i class="fas fa-sign-in-alt"></i> Entrar como Professor
+        </a>
+      </div>
+      <div class="portal-card reveal d3">
+        <div class="portal-card-icon"><i class="fas fa-users"></i></div>
+        <h3>Área do Responsável</h3>
+        <p>Acompanhe o desenvolvimento do seu filho: frequência, desempenho e comunicados.</p>
+        <a href="#" class="btn btn-outline-branco">
+          <span class="btn-shimmer"></span>
+          <i class="fas fa-sign-in-alt"></i> Entrar como Responsável
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal d1">
+        <div class="stat-number"><span data-count="3200" data-suffix="+">3200+</span></div>
+        <p class="stat-label">Alunos formados</p>
+      </div>
+      <div class="stat-item reveal d2">
+        <div class="stat-number"><span data-count="92" data-suffix="%">92%</span></div>
+        <p class="stat-label">Índice de satisfação</p>
+      </div>
+      <div class="stat-item reveal d3">
+        <div class="stat-number"><span data-count="8">8</span><span class="stat-suffix">anos</span></div>
+        <p class="stat-label">De história educacional</p>
+      </div>
+      <div class="stat-item reveal d4">
+        <div class="stat-number"><span data-count="47">47</span></div>
+        <p class="stat-label">Programas ativos</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SOBRE TEASER -->
+<section class="section section--branco">
+  <div class="container">
+    <div class="sobre-split">
+      <div class="reveal-left">
+        <span class="eyebrow">Nossa história</span>
+        <h2>Nascemos para ser <em>diferentes</em></h2>
+        <div class="divider divider-left" style="margin-top:1.5rem;margin-bottom:1.5rem;"></div>
+        <p style="margin-bottom:1.25rem;">O Instituto Arvorecer surgiu em 2017 da convicção de que a educação precisa ir além da transmissão de conteúdo. Queremos formar pessoas inteiras — profissionalmente competentes, humanamente conscientes e emocionalmente maduras.</p>
+        <p style="margin-bottom:2rem;color:var(--texto-suave);">Oito anos depois, mais de 3.200 alunos carregam em suas trajetórias a marca de uma educação que os enxergou por inteiro. Não como estudantes — como seres humanos em construção.</p>
+        <a href="sobre.html" class="btn btn-azul">
+          <span class="btn-shimmer"></span>
+          Nossa história completa <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="reveal-right">
+        <div class="img-collage">
+          <div class="collage-img collage-img-1">
+            <img src="https://loremflickr.com/600/400/student,studying?lock=1" alt="Aluno estudando" loading="lazy">
+          </div>
+          <div class="collage-img collage-img-2">
+            <img src="https://loremflickr.com/500/400/senior,learning,education?lock=5" alt="Adulto aprendendo" loading="lazy">
+          </div>
+          <div class="collage-img collage-img-3">
+            <img src="https://loremflickr.com/400/350/children,school,classroom?lock=9" alt="Criança na escola" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CURSOS EM DESTAQUE -->
+<section class="section section--palido">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Programas</span>
+      <h2>Que transformam trajetórias</h2>
+      <p>Programas desenhados com cuidado para quem sabe que transformação exige comprometimento. Teoria sólida, prática real e mentoria humana.</p>
+    </div>
+    <div class="grid-3" data-stagger>
+      <div class="card-curso reveal d1">
+        <div class="card-curso-img">
+          <img src="https://loremflickr.com/600/400/leadership,teamwork?lock=10" alt="Liderança Consciente" loading="lazy">
+          <span class="card-curso-badge">Liderança</span>
+        </div>
+        <div class="card-curso-body">
+          <div class="card-curso-meta">
+            <span><i class="fas fa-clock"></i> 6 meses</span>
+            <span><i class="fas fa-laptop"></i> Híbrido</span>
+            <span><i class="fas fa-users"></i> 30 vagas</span>
+          </div>
+          <h3>Liderança Consciente</h3>
+          <p>Para profissionais que querem liderar com inteligência emocional, comunicação assertiva e impacto humano real.</p>
+        </div>
+        <div class="card-curso-footer">
+          <div class="card-preco">A partir de R$ 3.200 <small>ou 12x R$ 295</small></div>
+          <a href="cursos.html" class="btn btn-azul btn-sm"><span class="btn-shimmer"></span>Saiba mais</a>
+        </div>
+      </div>
+      <div class="card-curso reveal d2">
+        <div class="card-curso-img">
+          <img src="https://loremflickr.com/600/400/business,strategy,office?lock=11" alt="Gestão Estratégica" loading="lazy">
+          <span class="card-curso-badge">Negócios</span>
+        </div>
+        <div class="card-curso-body">
+          <div class="card-curso-meta">
+            <span><i class="fas fa-clock"></i> 8 meses</span>
+            <span><i class="fas fa-building"></i> Presencial</span>
+            <span><i class="fas fa-users"></i> 25 vagas</span>
+          </div>
+          <h3>Gestão Estratégica</h3>
+          <p>Uma imersão no pensamento estratégico moderno para gestores que precisam tomar decisões complexas com clareza.</p>
+        </div>
+        <div class="card-curso-footer">
+          <div class="card-preco">A partir de R$ 4.500 <small>ou 12x R$ 415</small></div>
+          <a href="cursos.html" class="btn btn-azul btn-sm"><span class="btn-shimmer"></span>Saiba mais</a>
+        </div>
+      </div>
+      <div class="card-curso reveal d3">
+        <div class="card-curso-img">
+          <img src="https://loremflickr.com/600/400/teacher,education,classroom?lock=12" alt="Educação Transformadora" loading="lazy">
+          <span class="card-curso-badge">Educação</span>
+        </div>
+        <div class="card-curso-body">
+          <div class="card-curso-meta">
+            <span><i class="fas fa-clock"></i> 12 meses</span>
+            <span><i class="fas fa-wifi"></i> Híbrido</span>
+            <span><i class="fas fa-users"></i> 20 vagas</span>
+          </div>
+          <h3>Educação Transformadora</h3>
+          <p>Para educadores que querem reinventar sua prática com metodologias ativas e neurociência da aprendizagem.</p>
+        </div>
+        <div class="card-curso-footer">
+          <div class="card-preco">A partir de R$ 5.800 <small>ou 12x R$ 535</small></div>
+          <a href="cursos.html" class="btn btn-azul btn-sm"><span class="btn-shimmer"></span>Saiba mais</a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:3rem;">
+      <a href="cursos.html" class="btn btn-dourado btn-lg reveal">
+        <span class="btn-shimmer"></span>
+        Ver todos os programas <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section section--branco">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Depoimentos</span>
+      <h2>Quem passou pelo Arvorecer conta</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card-depoimento reveal d1">
+        <div class="stars">★★★★★</div>
+        <div class="quote-icon">"</div>
+        <p>O Instituto Arvorecer mudou a forma como eu vejo minha carreira e minha vida. Entrei buscando um certificado e saí com uma nova perspectiva sobre quem eu quero ser.</p>
+        <div class="depoimento-autor">
+          <div class="depoimento-foto">
+            <img src="https://i.pravatar.cc/100?img=47" alt="Camila Rodrigues" loading="lazy">
+          </div>
+          <div class="depoimento-info">
+            <strong>Camila Rodrigues</strong>
+            <span>Gestora de Pessoas · Formanda 2024</span>
+          </div>
+        </div>
+      </div>
+      <div class="card-depoimento reveal d2">
+        <div class="stars">★★★★★</div>
+        <div class="quote-icon">"</div>
+        <p>A profundidade dos conteúdos e o cuidado dos professores são incomparáveis. Aqui não somos números — somos tratados como pessoas em transformação.</p>
+        <div class="depoimento-autor">
+          <div class="depoimento-foto">
+            <img src="https://i.pravatar.cc/100?img=12" alt="Rafael Mendes" loading="lazy">
+          </div>
+          <div class="depoimento-info">
+            <strong>Rafael Mendes</strong>
+            <span>Líder de Equipes · Formando 2023</span>
+          </div>
+        </div>
+      </div>
+      <div class="card-depoimento reveal d3">
+        <div class="stars">★★★★★</div>
+        <div class="quote-icon">"</div>
+        <p>Já fiz outros cursos, mas nenhum me preparou para a vida real como o Arvorecer. A combinação de teoria e prática é simplesmente diferente de tudo que já vi.</p>
+        <div class="depoimento-autor">
+          <div class="depoimento-foto">
+            <img src="https://i.pravatar.cc/100?img=32" alt="Juliana Costa" loading="lazy">
+          </div>
+          <div class="depoimento-info">
+            <strong>Juliana Costa</strong>
+            <span>Empreendedora · Formanda 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG TEASER -->
+<section class="section section--cinza">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Blog</span>
+      <h2>Conhecimento que você carrega junto</h2>
+      <p>Reflexões, pesquisas e práticas sobre educação, liderança e desenvolvimento humano — escritas por quem vive isso todos os dias.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card-post reveal d1">
+        <div class="card-post-img">
+          <img src="https://loremflickr.com/600/350/leadership,meeting?lock=20" alt="Liderança" loading="lazy">
+        </div>
+        <div class="card-post-body">
+          <span class="post-cat">Liderança</span>
+          <h3>Como desenvolver inteligência emocional no ambiente de trabalho</h3>
+          <p>A habilidade mais subestimada do século pode ser aprendida com prática e intenção...</p>
+        </div>
+        <div class="card-post-footer">
+          <span>Dra. Marina Alves · 8 min</span>
+          <a href="blog.html" class="post-read-more">Ler <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="card-post reveal d2">
+        <div class="card-post-img">
+          <img src="https://loremflickr.com/600/350/elderly,study,book?lock=21" alt="Aprendizagem" loading="lazy">
+        </div>
+        <div class="card-post-body">
+          <span class="post-cat">Educação</span>
+          <h3>5 princípios da aprendizagem significativa que todo educador deve conhecer</h3>
+          <p>Ausubel criou o conceito há décadas, mas nunca foi tão urgente quanto hoje...</p>
+        </div>
+        <div class="card-post-footer">
+          <span>Prof. Carlos Eduardo · 7 min</span>
+          <a href="blog.html" class="post-read-more">Ler <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="card-post reveal d3">
+        <div class="card-post-img">
+          <img src="https://loremflickr.com/600/350/child,school,learning?lock=22" alt="Desenvolvimento Pessoal" loading="lazy">
+        </div>
+        <div class="card-post-body">
+          <span class="post-cat">Desenvolvimento Pessoal</span>
+          <h3>Por que o autoconhecimento é a base de qualquer transformação real</h3>
+          <p>Antes de qualquer técnica ou método, existe uma pergunta fundamental: quem você é?</p>
+        </div>
+        <div class="card-post-footer">
+          <span>Ma. Fernanda Lima · 6 min</span>
+          <a href="blog.html" class="post-read-more">Ler <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:3rem;">
+      <a href="blog.html" class="btn btn-outline-azul btn-lg reveal">Ver todos os artigos <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Newsletter</span>
+      <h2>Pronto para dar o próximo passo?</h2>
+      <p>Inscreva-se e receba conteúdos exclusivos sobre educação, liderança e desenvolvimento humano diretamente no seu e-mail.</p>
+    </div>
+    <form class="newsletter-form reveal" novalidate>
+      <input type="email" placeholder="Seu melhor e-mail" required aria-label="E-mail para newsletter">
+      <button type="submit" class="btn btn-dourado">
+        <span class="btn-shimmer"></span>
+        <i class="fas fa-paper-plane"></i> Quero receber
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Arvo<span class="gold">recer</span></a>
+        <p>Educação que planta raízes e liberta asas. Formamos pessoas que transformam o mundo ao seu redor.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="sobre.html">Sobre o Instituto</a></li>
+          <li><a href="cursos.html">Cursos e Programas</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Programas</h5>
+        <ul>
+          <li><a href="cursos.html">Liderança Consciente</a></li>
+          <li><a href="cursos.html">Gestão Estratégica</a></li>
+          <li><a href="cursos.html">Educação Transformadora</a></li>
+          <li><a href="cursos.html">Comunicação de Impacto</a></li>
+          <li><a href="cursos.html">Negócios com Propósito</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <ul>
+          <li><a href="mailto:contato@institutoarvorecer.com.br">contato@institutoarvorecer.com.br</a></li>
+          <li><a href="tel:+551134567890">(11) 3456-7890</a></li>
+          <li><a href="#">Av. das Palmeiras, 1.240<br>São Paulo – SP</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Instituto Arvorecer. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
